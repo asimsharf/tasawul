@@ -1,0 +1,11 @@
+target/
+.sqlx/
+Cargo.lock
+*.log
+.env
+reports/
+*.db
+.DS_Store
+.lldbinit
+
+.env

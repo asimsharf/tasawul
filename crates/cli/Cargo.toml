@@ -1,0 +1,36 @@
+[package]
+name = "trading-cli"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "trading-cli"
+path = "src/main.rs"
+
+[dependencies]
+trading-core = { path = "../core" }
+trading-data = { path = "../data" }
+trading-strategies = { path = "../strategies" }
+trading-risk = { path = "../risk" }
+trading-backtest = { path = "../backtest" }
+trading-execution = { path = "../execution" }
+trading-shared = { path = "../shared" }
+tokio = { workspace = true }
+sqlx = { workspace = true, features = ["migrate"] }
+serde = { workspace = true }
+serde_json = { workspace = true }
+chrono = { workspace = true }
+anyhow = { workspace = true }
+clap = { version = "4.4", features = ["derive"] }
+figment = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+rust_decimal = { workspace = true }
+rust_decimal_macros = "1.33"
+uuid = { workspace = true }
+toml = "0.8"
+sha2 = "0.10"
+dotenv = { workspace = true }
+

@@ -1,0 +1,211 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id            String    @id @default(cuid())
+  email         String    @unique
+  name          String?
+  passwordHash  String? // null if using magic link only
+  emailVerified DateTime?
+  image         String?
+  locale        String    @default("ar") // ar or en, default Arabic
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+
+  accounts    Account[]
+  sessions    Session[]
+  memberships Membership[]
+  auditLogs   AuditLog[]
+
+  @@map("users")
+}
+
+model Account {
+  id                String  @id @default(cuid())
+  userId            String
+  type              String
+  provider          String
+  providerAccountId String
+  refresh_token     String? @db.Text
+  access_token      String? @db.Text
+  expires_at        Int?
+  token_type        String?
+  scope             String?
+  id_token          String? @db.Text
+  session_state     String?
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([provider, providerAccountId])
+  @@map("accounts")
+}
+
+model Session {
+  id           String   @id @default(cuid())
+  sessionToken String   @unique
+  userId       String
+  expires      DateTime
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("sessions")
+}
+
+model VerificationToken {
+  identifier String
+  token      String   @unique
+  expires    DateTime
+
+  @@unique([identifier, token])
+  @@map("verification_tokens")
+}
+
+model Organization {
+  id        String   @id @default(cuid())
+  name      String
+  slug      String   @unique
+  locale    String? // Optional org-level locale override (ar or en)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  memberships    Membership[]
+  invites        Invite[]
+  apiCredentials ApiCredential[]
+  backtestRuns   BacktestRun[]
+  auditLogs      AuditLog[]
+
+  @@map("organizations")
+}
+
+enum Role {
+  OWNER
+  ADMIN
+  MEMBER
+  VIEWER
+}
+
+model Membership {
+  id             String   @id @default(cuid())
+  userId         String
+  organizationId String
+  role           Role     @default(MEMBER)
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+
+  user         User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+  organization Organization @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, organizationId])
+  @@map("memberships")
+}
+
+model Invite {
+  id             String    @id @default(cuid())
+  organizationId String
+  email          String
+  role           Role      @default(MEMBER)
+  token          String    @unique
+  expiresAt      DateTime
+  acceptedAt     DateTime?
+  createdAt      DateTime  @default(now())
+
+  organization Organization @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+
+  @@unique([organizationId, email])
+  @@map("invites")
+}
+
+model ApiCredential {
+  id              String    @id @default(cuid())
+  organizationId  String
+  label           String
+  apiBaseUrl      String
+  encryptedApiKey String    @db.Text // AES-256-GCM encrypted
+  keyHint         String // Last 4 chars for display
+  isActive        Boolean   @default(true)
+  createdAt       DateTime  @default(now())
+  rotatedAt       DateTime?
+  updatedAt       DateTime  @updatedAt
+
+  organization Organization @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+
+  @@map("api_credentials")
+}
+
+model BacktestRun {
+  id             String    @id @default(cuid())
+  organizationId String
+  market         String // US or TADAWUL
+  symbols        Json // Array of strings
+  startDate      DateTime  @map("start_date") // Map to snake_case for Rust API compatibility
+  endDate        DateTime  @map("end_date") // Map to snake_case for Rust API compatibility
+  strategy       String
+  initialCapital Decimal   @map("initial_capital") @db.Decimal(20, 8) // Map to snake_case numeric column for Rust API
+  execConfig     Json?     @map("exec_config") // Map to snake_case for Rust API compatibility
+  status         String    @default("queued") // queued, running, completed, failed
+  externalRunId  String?   @unique // Prisma uses camelCase, no mapping needed (column is externalRunId)
+  errorMessage   String?   @db.Text @map("error_message") // Map to snake_case for Rust API compatibility
+  attempts       Int       @default(0)
+  createdAt      DateTime  @default(now()) // Prisma uses camelCase, no mapping needed
+  updatedAt      DateTime  @updatedAt // Prisma uses camelCase, no mapping needed
+  lastPolledAt   DateTime? // Prisma uses camelCase, no mapping needed (column is lastPolledAt)
+
+  organization Organization    @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+  metrics      BacktestMetric?
+
+  @@index([organizationId, status])
+  @@index([organizationId, createdAt])
+  @@map("backtest_runs")
+}
+
+model BacktestMetric {
+  id            String   @id @default(cuid())
+  backtestRunId String   @unique
+  metricsJson   Json // Full metrics from Rust API
+  createdAt     DateTime @default(now())
+
+  backtestRun BacktestRun @relation(fields: [backtestRunId], references: [id], onDelete: Cascade)
+
+  @@map("backtest_metrics")
+}
+
+enum AuditAction {
+  USER_SIGNED_UP
+  USER_SIGNED_IN
+  ORG_CREATED
+  ORG_UPDATED
+  MEMBER_INVITED
+  MEMBER_JOINED
+  MEMBER_ROLE_CHANGED
+  MEMBER_REMOVED
+  API_CREDENTIAL_CREATED
+  API_CREDENTIAL_ROTATED
+  API_CREDENTIAL_DELETED
+  BACKTEST_CREATED
+  BACKTEST_VIEWED
+  BACKTEST_DELETED
+}
+
+model AuditLog {
+  id             String      @id @default(cuid())
+  organizationId String?
+  userId         String
+  action         AuditAction
+  metaJson       Json? // Additional metadata
+  createdAt      DateTime    @default(now())
+
+  organization Organization? @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+  user         User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([organizationId, createdAt])
+  @@index([userId, createdAt])
+  @@map("audit_logs")
+}

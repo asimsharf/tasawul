@@ -1,0 +1,20 @@
+# Tadawul Market Data Configuration
+
+# CSV provider settings
+[csv]
+# Base path to CSV files
+base_path = "./data/tadawul"
+
+# Filename pattern (optional)
+# Use {symbol} placeholder for symbol substitution
+# Examples:
+#   - "{symbol}.csv" -> "1120.csv"
+#   - "tadawul_{symbol}.csv" -> "tadawul_1120.csv"
+# If not specified, tries: {symbol}.csv, tadawul.csv
+filename_pattern = "{symbol}.csv"
+
+# Expected CSV format:
+# Required columns: Date, Open, High, Low, Close, Volume
+# Optional column: Symbol (for multi-symbol files)
+# Date format: YYYY-MM-DD or YYYY/MM/DD
+

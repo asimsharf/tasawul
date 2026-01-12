@@ -1,0 +1,19 @@
+[market]
+name = "US"
+timezone = "America/New_York"
+
+[sessions]
+[[sessions.session]]
+open = "09:30:00"
+close = "16:00:00"
+
+[trading]
+tick_size = 0.01
+min_order_size = 1.0
+max_order_size = null
+max_positions = null
+
+[holidays]
+# Add specific holidays here
+# Example: "2024-01-01" = "New Year's Day"
+

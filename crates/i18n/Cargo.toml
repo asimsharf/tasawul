@@ -1,0 +1,12 @@
+[package]
+name = "trading_i18n"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+serde_json = { workspace = true }
+anyhow = { workspace = true }
+thiserror = { workspace = true }
+http = "1.1"
+

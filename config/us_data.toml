@@ -1,0 +1,20 @@
+# US Market Data Provider Configuration
+
+# Provider selection
+# Options: "yahoo", "stooq", "stub"
+provider = "yahoo"
+
+[yahoo]
+# Yahoo Finance API configuration
+# Note: This uses the public Yahoo Finance API endpoint
+# For production use, consider using official API or a data vendor
+base_url = "https://query1.finance.yahoo.com/v8/finance/chart"
+timeout_seconds = 30
+max_retries = 3
+retry_delay_seconds = 1
+
+# Rate limiting (approximate)
+# Yahoo Finance may rate limit requests
+# Consider adding delays between requests for large batches
+requests_per_minute = 60
+

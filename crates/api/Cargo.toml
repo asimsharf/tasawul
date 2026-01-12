@@ -1,0 +1,47 @@
+[package]
+name = "trading-api"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[lib]
+path = "src/lib.rs"
+
+[dependencies]
+trading-core = { path = "../core" }
+trading-data = { path = "../data" }
+trading-strategies = { path = "../strategies" }
+trading-risk = { path = "../risk" }
+trading-backtest = { path = "../backtest" }
+trading-execution = { path = "../execution" }
+trading-shared = { path = "../shared" }
+trading_i18n = { path = "../i18n" }
+axum = { workspace = true }
+tokio = { workspace = true }
+sqlx = { workspace = true }
+redis = { workspace = true }
+sha2 = "0.10"
+prometheus = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+chrono = { workspace = true }
+anyhow = { workspace = true }
+thiserror = { workspace = true }
+uuid = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+rust_decimal = { workspace = true }
+rust_decimal_macros = "1.33"
+tower = { version = "0.4", features = ["util"] }
+utoipa = { version = "4.2", features = ["axum_extras", "chrono", "uuid", "decimal"] }
+utoipa-swagger-ui = { version = "6.0", features = ["axum"] }
+dotenv = { workspace = true }
+
+[dev-dependencies]
+trading-data = { path = "../data" }
+trading-shared = { path = "../shared" }
+rand = "0.8"
+sha2 = "0.10"
+tower = { version = "0.4", features = ["util"] }
+

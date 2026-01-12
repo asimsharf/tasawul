@@ -1,0 +1,264 @@
+{
+  "auth": {
+    "invalid_api_key": "مفتاح API غير صالح",
+    "rate_limited": "تم تجاوز حد المعدل المسموح به. يرجى المحاولة لاحقاً",
+    "forbidden": "غير مصرح به",
+    "unauthorized": "غير مصرح. يرجى تقديم مفتاح API صالح",
+    "sign_in": "تسجيل الدخول",
+    "sign_up": "إنشاء حساب",
+    "sign_out": "تسجيل الخروج",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "name": "الاسم",
+    "signing_in": "جاري تسجيل الدخول...",
+    "invalid_credentials": "البريد الإلكتروني أو كلمة المرور غير صحيحة",
+    "auth_error": "حدث خطأ. يرجى المحاولة مرة أخرى.",
+    "no_account": "ليس لديك حساب؟",
+    "have_account": "لديك حساب بالفعل؟",
+    "invalid_email": "عنوان بريد إلكتروني غير صالح",
+    "password_min": "يجب أن تكون كلمة المرور 8 أحرف على الأقل",
+    "name_min": "يجب أن يكون الاسم حرفين على الأقل",
+    "creating_account": "جاري إنشاء الحساب...",
+    "failed_to_create_account": "فشل إنشاء الحساب"
+  },
+  "validation": {
+    "required": "هذا الحقل مطلوب",
+    "invalid_date": "تاريخ غير صالح",
+    "invalid_date_range": "نطاق التاريخ غير صالح",
+    "invalid_market": "السوق غير صالح",
+    "invalid_symbol": "الرمز غير صالح",
+    "invalid_capital": "رأس المال الأولي يجب أن يكون أكبر من الصفر",
+    "empty_symbols": "يجب تحديد رمز واحد على الأقل"
+  },
+  "backtest": {
+    "not_found": "لم يتم العثور على اختبار الاستراتيجية",
+    "create": "إنشاء اختبار استراتيجية",
+    "list": "قائمة الاختبارات",
+    "status": {
+      "queued": "في قائمة الانتظار",
+      "running": "قيد التشغيل",
+      "completed": "مكتمل",
+      "failed": "فشل"
+    }
+  },
+  "common": {
+    "loading": "جاري التحميل...",
+    "error": "خطأ",
+    "success": "نجح",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "create": "إنشاء",
+    "search": "بحث",
+    "filter": "تصفية",
+    "language": "اللغة",
+    "arabic": "العربية",
+    "english": "الإنجليزية",
+    "view": "عرض",
+    "actions": "الإجراءات",
+    "created": "تاريخ الإنشاء",
+    "market": "السوق",
+    "strategy": "الاستراتيجية",
+    "status": "الحالة",
+    "initial_capital": "رأس المال الأولي",
+    "email": "البريد الإلكتروني",
+    "role": "الدور",
+    "total_return": "إجمالي العائد",
+    "cagr": "معدل النمو السنوي المركب",
+    "sharpe_ratio": "نسبة شارب",
+    "max_drawdown": "أقصى انخفاض",
+    "win_rate": "معدل الربح",
+    "total_trades": "إجمالي الصفقات",
+    "na": "غير متاح",
+    "not_available": "غير متاح",
+    "polling": "جاري الاستعلام"
+  },
+  "nav": {
+    "dashboard": "لوحة التحكم",
+    "backtests": "الاختبارات",
+    "new_backtest": "اختبار جديد",
+    "compare": "مقارنة",
+    "organizations": "المنظمات",
+    "audit_log": "سجل التدقيق",
+    "trading_platform": "منصة التداول"
+  },
+  "dashboard": {
+    "title": "لوحة التحكم",
+    "total_runs": "إجمالي الاختبارات",
+    "running": "قيد التشغيل",
+    "completed": "مكتملة",
+    "failed": "فاشلة",
+    "recent_runs": "الاختبارات الأخيرة",
+    "no_runs": "لا توجد اختبارات حتى الآن"
+  },
+  "backtests": {
+    "title": "الاختبارات",
+    "new_backtest": "اختبار جديد",
+    "no_organization": "لم يتم العثور على منظمة",
+    "no_backtests": "لا توجد اختبارات",
+    "symbols": "الرموز",
+    "loading_symbols": "جاري تحميل الرموز...",
+    "no_symbols": "لا توجد رموز متاحة لهذا السوق. يرجى التأكد من استيراد البيانات أولاً.",
+    "symbols_error": "فشل تحميل الرموز. يرجى التحقق من بيانات اعتماد API الخاصة بك.",
+    "wait_for_symbols": "يرجى الانتظار حتى يتم تحميل الرموز",
+    "start_date": "تاريخ البداية",
+    "end_date": "تاريخ النهاية",
+    "initial_capital": "رأس المال الأولي",
+    "create_backtest": "إنشاء اختبار",
+    "creating": "جاري الإنشاء...",
+    "create_error": "حدث خطأ. يرجى المحاولة مرة أخرى.",
+    "failed_to_create": "فشل إنشاء الاختبار",
+    "strategy_trend_v1": "اتباع الاتجاه الإصدار 1",
+    "details": {
+      "title": "تفاصيل الاختبار",
+      "refresh": "تحديث",
+      "view_report": "عرض التقرير",
+      "hide_report": "إخفاء التقرير",
+      "tabs": {
+        "metrics": "المقاييس",
+        "equity": "منحنى الأسهم",
+        "trades": "الصفقات",
+        "report": "التقرير"
+      },
+      "equity": {
+        "title": "منحنى الأسهم",
+        "loading": "جاري تحميل منحنى الأسهم...",
+        "error": "فشل تحميل منحنى الأسهم",
+        "empty": "لا توجد بيانات منحنى أسهم",
+        "show_drawdown": "إظهار الانخفاض",
+        "hide_drawdown": "إخفاء الانخفاض",
+        "equity_label": "الأسهم",
+        "drawdown_label": "الانخفاض (%)"
+      },
+      "trades": {
+        "title": "الصفقات",
+        "loading": "جاري تحميل الصفقات...",
+        "error": "فشل تحميل الصفقات",
+        "empty": "لا توجد صفقات",
+        "table": {
+          "time": "الوقت",
+          "symbol": "الرمز",
+          "side": "النوع",
+          "quantity": "الكمية",
+          "price": "السعر",
+          "commission": "العمولة",
+          "slippage": "الانزلاق"
+        },
+        "pagination": {
+          "previous": "السابق",
+          "next": "التالي",
+          "page": "الصفحة",
+          "of": "من",
+          "showing": "عرض",
+          "to": "إلى",
+          "of_total": "من إجمالي"
+        },
+        "filters": {
+          "all": "الكل",
+          "buy": "شراء",
+          "sell": "بيع",
+          "search_symbol": "البحث عن رمز..."
+        }
+      }
+    }
+  },
+  "compare": {
+    "title": "مقارنة الاختبارات",
+    "select_runs": "اختر الاختبارات (حتى 4)",
+    "no_organization": "لم يتم العثور على منظمة",
+    "no_runs": "لا توجد اختبارات مكتملة للمقارنة",
+    "metric": "المقياس",
+    "total_return": "إجمالي العائد",
+    "cagr": "معدل النمو السنوي المركب",
+    "sharpe_ratio": "نسبة شارب",
+    "max_drawdown": "أقصى انخفاض",
+    "win_rate": "معدل الربح",
+    "total_trades": "إجمالي الصفقات",
+    "na": "غير متاح"
+  },
+  "organizations": {
+    "title": "المنظمات",
+    "create_organization": "إنشاء منظمة",
+    "name": "الاسم",
+    "creating": "جاري الإنشاء...",
+    "create_error": "حدث خطأ",
+    "failed_to_create": "فشل إنشاء المنظمة",
+    "slug": "المعرف",
+    "role": "الدور",
+    "settings_link": "الإعدادات",
+    "no_organizations": "لا توجد منظمات",
+    "settings": {
+      "title": "إعدادات المنظمة",
+      "tabs": {
+        "general": "عام",
+        "members": "الأعضاء",
+        "credentials": "بيانات اعتماد API"
+      },
+      "fields": {
+        "name": "الاسم",
+        "slug": "المعرف",
+        "label": "التسمية",
+        "label_placeholder": "API الإنتاج",
+        "api_base_url": "عنوان URL الأساسي لـ API",
+        "api_key": "مفتاح API"
+      },
+      "existing_credentials": "بيانات الاعتماد الموجودة",
+      "no_credentials": "لا توجد بيانات اعتماد",
+      "key_hint": "مفتاح",
+      "active": "نشط",
+      "inactive": "غير نشط",
+      "created": "تم الإنشاء",
+      "rotate": "تدوير",
+      "add_new_credential": "إضافة بيانات اعتماد جديدة",
+      "test_connection": "اختبار الاتصال",
+      "testing": "جاري الاختبار...",
+      "create_credential": "إنشاء بيانات اعتماد",
+      "connection_success": "نجح الاتصال!",
+      "connection_failed": "فشل الاتصال",
+      "create_failed": "فشل إنشاء بيانات الاعتماد",
+      "no_members": "لا يوجد أعضاء"
+    }
+  },
+  "audit": {
+    "title": "سجل التدقيق",
+    "no_organization": "لم يتم العثور على منظمة",
+    "no_logs": "لا توجد سجلات تدقيق",
+    "timestamp": "الوقت",
+    "user": "المستخدم",
+    "action": "الإجراء",
+    "details": "التفاصيل",
+    "actions": {
+      "API_CREDENTIAL_CREATED": "إنشاء بيانات اعتماد API",
+      "API_CREDENTIAL_ROTATED": "تغيير بيانات اعتماد API",
+      "API_CREDENTIAL_DEACTIVATED": "تعطيل بيانات اعتماد API",
+      "USER_SIGNED_UP": "تسجيل مستخدم جديد",
+      "ORGANIZATION_CREATED": "إنشاء منظمة",
+      "ORGANIZATION_UPDATED": "تحديث منظمة",
+      "MEMBER_INVITED": "دعوة عضو",
+      "MEMBER_ADDED": "إضافة عضو",
+      "MEMBER_REMOVED": "إزالة عضو",
+      "ROLE_CHANGED": "تغيير الدور",
+      "BACKTEST_CREATED": "إنشاء اختبار",
+      "BACKTEST_COMPLETED": "اكتمال الاختبار",
+      "BACKTEST_FAILED": "فشل الاختبار"
+    }
+  },
+  "landing": {
+    "title": "منصة احترافية لاختبار استراتيجيات التداول",
+    "description": "قم بتشغيل اختبارات متقدمة باستخدام بيانات السوق الحقيقية. حلل الأداء وقارن الاستراتيجيات واتخذ قرارات تداول مدعومة بالبيانات.",
+    "get_started": "ابدأ الآن",
+    "multi_market_title": "دعم أسواق متعددة",
+    "multi_market_desc": "اختبر الاستراتيجيات على أسواق الولايات المتحدة وتداول باستخدام بيانات تاريخية حقيقية.",
+    "analytics_title": "تحليلات متقدمة",
+    "analytics_desc": "مقاييس شاملة تشمل نسبة شارب وتحليل الانخفاضات والمزيد.",
+    "collaboration_title": "تعاون الفريق",
+    "collaboration_desc": "شارك النتائج مع فريقك وقارن الاختبارات وتتبع الأداء بمرور الوقت."
+  },
+  "system": {
+    "internal_error": "حدث خطأ داخلي. يرجى المحاولة لاحقاً",
+    "bad_request": "طلب غير صالح",
+    "not_found": "الصفحة غير موجودة"
+  }
+}
+

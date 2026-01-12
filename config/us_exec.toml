@@ -1,0 +1,18 @@
+# US Market Execution Configuration
+
+fill_policy = "NextOpen"
+queue_out_of_session_orders = true
+max_participation_rate = 0.05  # 5% of candle volume
+slippage_bps_base = 10  # 0.1% base slippage
+slippage_vol_multiplier = 1.5
+spread_bps = 5  # 0.05% spread
+allow_partial_fills = true
+cancel_at_session_close = false
+commission_per_share = 0.005  # $0.005 per share
+min_commission = 1.0  # $1 minimum
+
+# US doesn't have daily price limits
+tadawul_daily_limit_percent = null
+tadawul_limit_up_allow_buys = false
+tadawul_limit_down_allow_sells = false
+

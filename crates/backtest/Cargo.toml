@@ -1,0 +1,23 @@
+[package]
+name = "trading-backtest"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+trading-core = { path = "../core" }
+trading-data = { path = "../data" }
+trading-strategies = { path = "../strategies" }
+trading-risk = { path = "../risk" }
+trading-execution = { path = "../execution" }
+tokio = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+chrono = { workspace = true }
+anyhow = { workspace = true }
+thiserror = { workspace = true }
+rust_decimal = { workspace = true }
+rust_decimal_macros = "1.33"
+tracing = { workspace = true }
+

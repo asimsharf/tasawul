@@ -1,0 +1,25 @@
+[package]
+name = "trading-data"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+trading-core = { path = "../core" }
+tokio = { workspace = true }
+sqlx = { workspace = true }
+serde = { workspace = true }
+chrono = { workspace = true }
+anyhow = { workspace = true }
+thiserror = { workspace = true }
+async-trait = { workspace = true }
+tracing = { workspace = true }
+rust_decimal = { workspace = true }
+rust_decimal_macros = "1.33"
+serde_json = { workspace = true }
+reqwest = { workspace = true }
+chrono-tz = "0.9"
+csv = "1.3"
+tempfile = "3.8"
+

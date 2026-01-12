@@ -1,0 +1,56 @@
+{
+  "auth": {
+    "invalid_api_key": "Invalid API key",
+    "rate_limited": "Rate limit exceeded. Please try again later",
+    "forbidden": "Forbidden",
+    "unauthorized": "Unauthorized. Please provide a valid API key",
+    "api_key_not_found": "API key not found",
+    "api_key_inactive": "API key is inactive"
+  },
+  "validation": {
+    "required": "This field is required",
+    "invalid_date": "Invalid date",
+    "invalid_date_range": "Invalid date range. End date must be after start date",
+    "invalid_market": "Invalid market",
+    "invalid_symbol": "Invalid symbol",
+    "invalid_capital": "Initial capital must be greater than zero",
+    "empty_symbols": "At least one symbol must be specified",
+    "invalid_strategy": "Invalid strategy"
+  },
+  "backtest": {
+    "not_found": "Backtest not found",
+    "invalid_request": "Invalid request",
+    "invalid_market": "Market not supported",
+    "creation_failed": "Failed to create backtest",
+    "already_running": "Backtest is already running",
+    "queue_failed": "Failed to enqueue job"
+  },
+  "system": {
+    "internal_error": "An internal error occurred. Please try again later",
+    "database_error": "Database error",
+    "redis_error": "Redis error",
+    "service_unavailable": "Service is currently unavailable",
+    "bad_request": "Bad request"
+  },
+  "market": {
+    "not_found": "Market not found",
+    "unsupported": "Market not supported"
+  },
+  "symbol": {
+    "not_found": "Symbol not found",
+    "no_data": "No data available for this symbol"
+  },
+  "report": {
+    "not_found": "Report not found",
+    "generation_failed": "Failed to generate report"
+  },
+  "trades": {
+    "not_found": "Trades not found",
+    "fetch_failed": "Failed to fetch trades"
+  },
+  "equity": {
+    "not_found": "Equity curve not found",
+    "fetch_failed": "Failed to fetch equity curve"
+  }
+}
+

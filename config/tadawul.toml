@@ -1,0 +1,19 @@
+[market]
+name = "TADAWUL"
+timezone = "Asia/Riyadh"
+
+[sessions]
+[[sessions.session]]
+open = "10:00:00"
+close = "15:00:00"
+
+[trading]
+tick_size = 0.01
+min_order_size = 1.0
+max_order_size = null
+max_positions = null
+
+[holidays]
+# Add specific holidays here
+# Example: "2024-02-22" = "Founding Day"
+

@@ -1,0 +1,56 @@
+{
+  "auth": {
+    "invalid_api_key": "مفتاح API غير صالح",
+    "rate_limited": "تم تجاوز حد المعدل المسموح به. يرجى المحاولة لاحقاً",
+    "forbidden": "غير مصرح به",
+    "unauthorized": "غير مصرح. يرجى تقديم مفتاح API صالح",
+    "api_key_not_found": "مفتاح API غير موجود",
+    "api_key_inactive": "مفتاح API غير نشط"
+  },
+  "validation": {
+    "required": "هذا الحقل مطلوب",
+    "invalid_date": "تاريخ غير صالح",
+    "invalid_date_range": "نطاق التاريخ غير صالح. يجب أن يكون تاريخ الانتهاء بعد تاريخ البداية",
+    "invalid_market": "السوق غير صالح",
+    "invalid_symbol": "الرمز غير صالح",
+    "invalid_capital": "رأس المال الأولي يجب أن يكون أكبر من الصفر",
+    "empty_symbols": "يجب تحديد رمز واحد على الأقل",
+    "invalid_strategy": "الاستراتيجية غير صالحة"
+  },
+  "backtest": {
+    "not_found": "لم يتم العثور على اختبار الاستراتيجية",
+    "invalid_request": "طلب غير صالح",
+    "invalid_market": "السوق غير مدعوم",
+    "creation_failed": "فشل إنشاء اختبار الاستراتيجية",
+    "already_running": "اختبار الاستراتيجية قيد التشغيل بالفعل",
+    "queue_failed": "فشل إضافة المهمة إلى قائمة الانتظار"
+  },
+  "system": {
+    "internal_error": "حدث خطأ داخلي. يرجى المحاولة لاحقاً",
+    "database_error": "خطأ في قاعدة البيانات",
+    "redis_error": "خطأ في Redis",
+    "service_unavailable": "الخدمة غير متاحة حالياً",
+    "bad_request": "طلب غير صالح"
+  },
+  "market": {
+    "not_found": "السوق غير موجود",
+    "unsupported": "السوق غير مدعوم"
+  },
+  "symbol": {
+    "not_found": "الرمز غير موجود",
+    "no_data": "لا توجد بيانات متاحة لهذا الرمز"
+  },
+  "report": {
+    "not_found": "التقرير غير موجود",
+    "generation_failed": "فشل إنشاء التقرير"
+  },
+  "trades": {
+    "not_found": "لم يتم العثور على الصفقات",
+    "fetch_failed": "فشل جلب الصفقات"
+  },
+  "equity": {
+    "not_found": "لم يتم العثور على منحنى الأسهم",
+    "fetch_failed": "فشل جلب منحنى الأسهم"
+  }
+}
+

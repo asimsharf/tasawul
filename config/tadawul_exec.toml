@@ -1,0 +1,18 @@
+# Tadawul Market Execution Configuration
+
+fill_policy = "NextOpen"
+queue_out_of_session_orders = true
+max_participation_rate = 0.03  # 3% of candle volume (more conservative for Tadawul)
+slippage_bps_base = 15  # 0.15% base slippage (slightly higher for Tadawul)
+slippage_vol_multiplier = 2.0  # Higher volatility multiplier
+spread_bps = 8  # 0.08% spread
+allow_partial_fills = true
+cancel_at_session_close = true  # Cancel unfilled orders at session end
+commission_per_share = 0.005
+min_commission = 1.0
+
+# Tadawul daily price limits (10% up/down)
+tadawul_daily_limit_percent = 10.0
+tadawul_limit_up_allow_buys = false  # Block buys when limit up is hit
+tadawul_limit_down_allow_sells = false  # Block sells when limit down is hit
+

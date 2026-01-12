@@ -1,0 +1,264 @@
+{
+  "auth": {
+    "invalid_api_key": "Invalid API key",
+    "rate_limited": "Rate limit exceeded. Please try again later",
+    "forbidden": "Forbidden",
+    "unauthorized": "Unauthorized. Please provide a valid API key",
+    "sign_in": "Sign In",
+    "sign_up": "Sign Up",
+    "sign_out": "Sign Out",
+    "email": "Email",
+    "password": "Password",
+    "name": "Name",
+    "signing_in": "Signing in...",
+    "invalid_credentials": "Invalid email or password",
+    "auth_error": "An error occurred. Please try again.",
+    "no_account": "Don't have an account?",
+    "have_account": "Already have an account?",
+    "invalid_email": "Invalid email address",
+    "password_min": "Password must be at least 8 characters",
+    "name_min": "Name must be at least 2 characters",
+    "creating_account": "Creating account...",
+    "failed_to_create_account": "Failed to create account"
+  },
+  "validation": {
+    "required": "This field is required",
+    "invalid_date": "Invalid date",
+    "invalid_date_range": "Invalid date range",
+    "invalid_market": "Invalid market",
+    "invalid_symbol": "Invalid symbol",
+    "invalid_capital": "Initial capital must be greater than zero",
+    "empty_symbols": "At least one symbol must be specified"
+  },
+  "backtest": {
+    "not_found": "Backtest not found",
+    "create": "Create Backtest",
+    "list": "Backtest List",
+    "status": {
+      "queued": "Queued",
+      "running": "Running",
+      "completed": "Completed",
+      "failed": "Failed"
+    }
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "search": "Search",
+    "filter": "Filter",
+    "language": "Language",
+    "arabic": "Arabic",
+    "english": "English",
+    "view": "View",
+    "actions": "Actions",
+    "created": "Created",
+    "market": "Market",
+    "strategy": "Strategy",
+    "status": "Status",
+    "initial_capital": "Initial Capital",
+    "email": "Email",
+    "role": "Role",
+    "total_return": "Total Return",
+    "cagr": "CAGR",
+    "sharpe_ratio": "Sharpe Ratio",
+    "max_drawdown": "Max Drawdown",
+    "win_rate": "Win Rate",
+    "total_trades": "Total Trades",
+    "na": "N/A",
+    "not_available": "Not Available",
+    "polling": "Polling"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "backtests": "Backtests",
+    "new_backtest": "New Backtest",
+    "compare": "Compare",
+    "organizations": "Organizations",
+    "audit_log": "Audit Log",
+    "trading_platform": "Trading Platform"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "total_runs": "Total Runs",
+    "running": "Running",
+    "completed": "Completed",
+    "failed": "Failed",
+    "recent_runs": "Recent Runs",
+    "no_runs": "No runs yet"
+  },
+  "backtests": {
+    "title": "Backtests",
+    "new_backtest": "New Backtest",
+    "no_organization": "No organization found",
+    "no_backtests": "No backtests",
+    "symbols": "Symbols",
+    "loading_symbols": "Loading symbols...",
+    "no_symbols": "No symbols available for this market. Please ensure data has been ingested first.",
+    "symbols_error": "Failed to load symbols. Please check your API credentials.",
+    "wait_for_symbols": "Please wait for symbols to load",
+    "start_date": "Start Date",
+    "end_date": "End Date",
+    "initial_capital": "Initial Capital",
+    "create_backtest": "Create Backtest",
+    "creating": "Creating...",
+    "create_error": "An error occurred. Please try again.",
+    "failed_to_create": "Failed to create backtest",
+    "strategy_trend_v1": "Trend Following v1",
+    "details": {
+      "title": "Backtest Details",
+      "refresh": "Refresh",
+      "view_report": "View Report",
+      "hide_report": "Hide Report",
+      "tabs": {
+        "metrics": "Metrics",
+        "equity": "Equity Curve",
+        "trades": "Trades",
+        "report": "Report"
+      },
+      "equity": {
+        "title": "Equity Curve",
+        "loading": "Loading equity curve...",
+        "error": "Failed to load equity curve",
+        "empty": "No equity curve data available",
+        "show_drawdown": "Show Drawdown",
+        "hide_drawdown": "Hide Drawdown",
+        "equity_label": "Equity",
+        "drawdown_label": "Drawdown (%)"
+      },
+      "trades": {
+        "title": "Trades",
+        "loading": "Loading trades...",
+        "error": "Failed to load trades",
+        "empty": "No trades available",
+        "table": {
+          "time": "Time",
+          "symbol": "Symbol",
+          "side": "Side",
+          "quantity": "Quantity",
+          "price": "Price",
+          "commission": "Commission",
+          "slippage": "Slippage"
+        },
+        "pagination": {
+          "previous": "Previous",
+          "next": "Next",
+          "page": "Page",
+          "of": "of",
+          "showing": "Showing",
+          "to": "to",
+          "of_total": "of"
+        },
+        "filters": {
+          "all": "All",
+          "buy": "Buy",
+          "sell": "Sell",
+          "search_symbol": "Search symbol..."
+        }
+      }
+    }
+  },
+  "compare": {
+    "title": "Compare Backtests",
+    "select_runs": "Select Runs (up to 4)",
+    "no_organization": "No organization found",
+    "no_runs": "No completed runs to compare",
+    "metric": "Metric",
+    "total_return": "Total Return",
+    "cagr": "CAGR",
+    "sharpe_ratio": "Sharpe Ratio",
+    "max_drawdown": "Max Drawdown",
+    "win_rate": "Win Rate",
+    "total_trades": "Total Trades",
+    "na": "N/A"
+  },
+  "organizations": {
+    "title": "Organizations",
+    "create_organization": "Create Organization",
+    "name": "Name",
+    "creating": "Creating...",
+    "create_error": "An error occurred",
+    "failed_to_create": "Failed to create organization",
+    "slug": "Slug",
+    "role": "Role",
+    "settings_link": "Settings",
+    "no_organizations": "No organizations",
+    "settings": {
+      "title": "Organization Settings",
+      "tabs": {
+        "general": "General",
+        "members": "Members",
+        "credentials": "API Credentials"
+      },
+      "fields": {
+        "name": "Name",
+        "slug": "Slug",
+        "label": "Label",
+        "label_placeholder": "Production API",
+        "api_base_url": "API Base URL",
+        "api_key": "API Key"
+      },
+      "existing_credentials": "Existing Credentials",
+      "no_credentials": "No credentials",
+      "key_hint": "Key",
+      "active": "Active",
+      "inactive": "Inactive",
+      "created": "Created",
+      "rotate": "Rotate",
+      "add_new_credential": "Add New Credential",
+      "test_connection": "Test Connection",
+      "testing": "Testing...",
+      "create_credential": "Create Credential",
+      "connection_success": "Connection successful!",
+      "connection_failed": "Connection failed",
+      "create_failed": "Failed to create credential",
+      "no_members": "No members"
+    }
+  },
+  "audit": {
+    "title": "Audit Log",
+    "no_organization": "No organization found",
+    "no_logs": "No audit logs",
+    "timestamp": "Timestamp",
+    "user": "User",
+    "action": "Action",
+    "details": "Details",
+    "actions": {
+      "API_CREDENTIAL_CREATED": "API Credential Created",
+      "API_CREDENTIAL_ROTATED": "API Credential Rotated",
+      "API_CREDENTIAL_DEACTIVATED": "API Credential Deactivated",
+      "USER_SIGNED_UP": "User Signed Up",
+      "ORGANIZATION_CREATED": "Organization Created",
+      "ORGANIZATION_UPDATED": "Organization Updated",
+      "MEMBER_INVITED": "Member Invited",
+      "MEMBER_ADDED": "Member Added",
+      "MEMBER_REMOVED": "Member Removed",
+      "ROLE_CHANGED": "Role Changed",
+      "BACKTEST_CREATED": "Backtest Created",
+      "BACKTEST_COMPLETED": "Backtest Completed",
+      "BACKTEST_FAILED": "Backtest Failed"
+    }
+  },
+  "landing": {
+    "title": "Professional Trading Backtest Platform",
+    "description": "Run sophisticated backtests with real market data. Analyze performance, compare strategies, and make data-driven trading decisions.",
+    "get_started": "Get Started",
+    "multi_market_title": "Multi-Market Support",
+    "multi_market_desc": "Backtest strategies on US and Tadawul markets with real historical data.",
+    "analytics_title": "Advanced Analytics",
+    "analytics_desc": "Comprehensive metrics including Sharpe ratio, drawdown analysis, and more.",
+    "collaboration_title": "Team Collaboration",
+    "collaboration_desc": "Share results with your team, compare runs, and track performance over time."
+  },
+  "system": {
+    "internal_error": "An internal error occurred. Please try again later",
+    "bad_request": "Bad request",
+    "not_found": "Page not found"
+  }
+}
+

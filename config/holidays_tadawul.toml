@@ -1,0 +1,14 @@
+# Tadawul Market Holidays
+# Format: YYYY-MM-DD
+# Multiple years can be listed
+
+holidays = [
+    "2024-02-22",  # Founding Day
+    "2024-06-16",  # Eid al-Adha (example)
+    "2024-06-17",  # Eid al-Adha (example)
+    "2024-06-18",  # Eid al-Adha (example)
+    "2024-09-23",  # Saudi National Day
+    "2025-02-22",  # Founding Day
+    "2025-09-23",  # Saudi National Day
+]
+
